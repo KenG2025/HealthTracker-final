@@ -55,9 +55,22 @@
 		BD5C50522F3EB4150098EFB1 /* HealthTracker Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "HealthTracker Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BD5C51AD2F47F0020098EFB1 /* Exceptions for "HealthTracker Watch App" folder in "HealthTracker Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"HealthTracker-Watch-App-Info.plist",
+			);
+			target = BD5C50382F3EB4140098EFB1 /* HealthTracker Watch App */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		BD5C503D2F3EB4140098EFB1 /* HealthTracker Watch App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BD5C51AD2F47F0020098EFB1 /* Exceptions for "HealthTracker Watch App" folder in "HealthTracker Watch App" target */,
+			);
 			path = "HealthTracker Watch App";
 			sourceTree = "<group>";
 		};
@@ -455,7 +468,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "HealthTracker-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = HealthTracker;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Used for test purposes";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -488,7 +503,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "HealthTracker-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = HealthTracker;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Used for test purposes";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
