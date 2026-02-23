@@ -31,7 +31,7 @@ struct MainDashboardView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
-                Text("Today")
+                Text("Today.")
                     .font(.system(size: 14, weight: .medium))
                     .foregroundColor(.gray)
                 
